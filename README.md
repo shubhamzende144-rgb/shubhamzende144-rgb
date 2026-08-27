@@ -22,7 +22,7 @@
 [![Degree](https://img.shields.io/badge/Education-B.Tech%20Electronics%20Eng.--7C3AED?style=for-the-badge&logo=academicons&logoColor=white)](https://shubhamzende.in)
 [![Location](https://img.shields.io/badge/Location-Pune%2C%20India%20%F0%9F%87%AE%F0%9F%87%B3-06B6D4?style=for-the-badge&logo=googlemaps&logoColor=white)](https://maps.google.com/?q=Pune,India)
 [![Portfolio](https://img.shields.io/badge/Portfolio-shubhamzende.in-10B981?style=for-the-badge&logo=googlechrome&logoColor=white)](https://shubhamzende.in)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Shubham%20Zende-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/shubhamzende)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Shubham%20Zende-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shubham-zende-7697bb349/)
 [![Email](https://img.shields.io/badge/Email-shubhamzende144%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shubhamzende144@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-shubhamzende144--rgb-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shubhamzende144-rgb)
 
