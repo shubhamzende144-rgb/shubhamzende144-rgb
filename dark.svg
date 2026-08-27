@@ -308,7 +308,7 @@
         <animate attributeName="opacity" values="0; 1" dur="0.5s" begin="0.5s" fill="freeze" />
         <rect width="610" height="34" rx="8" class="card-row" />
         <text x="14" y="21" class="font-sans text-muted" font-size="12" font-weight="500">
-          🎓 <tspan fill="#F8FAFC" font-weight="600">Education:</tspan> B.Tech in Computer Science &amp; Engineering
+          🎓 <tspan fill="#F8FAFC" font-weight="600">Education:</tspan> Electronics Engineering @ I2IT Pune
         </text>
       </g>
 

@@ -11,7 +11,7 @@
 ### 🚀 About Me
 
 - 📍 Based in **Pune, Maharashtra, India 🇮🇳**
-- 🎓 B.Tech in **Computer Science & Engineering**
+- 🎓 **Electronics Engineering Student at I2IT Pune**
 - ⚡ Currently focused on **Building AI-Powered Systems, Full-Stack Applications & SaaS**
 - 🌐 Portfolio: **[shubhamzende.in](https://shubhamzende.in)**
 - 📫 Contact: **shubhamzende144@gmail.com**
