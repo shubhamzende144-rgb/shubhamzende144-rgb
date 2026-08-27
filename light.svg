@@ -1,0 +1,470 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 610" width="1180" height="610">
+  <defs>
+    <!-- Light Mode Styles & Fonts -->
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700;800&amp;display=swap');
+      
+      .bg-main { fill: #FFFFFF; }
+      .text-primary { fill: #0F172A; font-family: 'Inter', system-ui, -apple-system, sans-serif; }
+      .text-muted { fill: #475569; font-family: 'Inter', system-ui, -apple-system, sans-serif; }
+      .text-accent { fill: url(#accentGradient); font-family: 'Inter', system-ui, -apple-system, sans-serif; }
+      .font-mono { font-family: 'Fira Code', monospace, Courier; }
+      .font-sans { font-family: 'Inter', system-ui, -apple-system, sans-serif; }
+      
+      .panel-bg { fill: #F8FAFC; fill-opacity: 0.88; stroke: rgba(15, 23, 42, 0.08); stroke-width: 1; }
+      .card-row { fill: rgba(255, 255, 255, 0.85); stroke: rgba(15, 23, 42, 0.06); stroke-width: 1; }
+      .pill-bg { fill: rgba(241, 245, 249, 0.95); stroke: rgba(37, 99, 235, 0.25); stroke-width: 1; }
+      
+      /* Soft Light Shadows */
+      .glow-shadow { filter: url(#glowFilter); }
+      .glass-shadow { filter: url(#glassShadow); }
+    </style>
+
+    <!-- Filters for Soft Light Glow & Shadow -->
+    <filter id="glowFilter" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+    
+    <filter id="glassShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#0F172A" flood-opacity="0.08" />
+    </filter>
+
+    <filter id="orbBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="90" />
+    </filter>
+
+    <!-- Dynamic Light Mode Accent Gradient -->
+    <linearGradient id="accentGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB">
+        <animate attributeName="stop-color" values="#2563EB; #06B6D4; #10B981; #2563EB" dur="8s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="50%" stop-color="#06B6D4">
+        <animate attributeName="stop-color" values="#06B6D4; #10B981; #2563EB; #06B6D4" dur="8s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#10B981">
+        <animate attributeName="stop-color" values="#10B981; #2563EB; #06B6D4; #10B981" dur="8s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+
+    <!-- Light ASCII Color Gradient (Blue -> Cyan) -->
+    <linearGradient id="asciiGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB">
+        <animate attributeName="stop-color" values="#2563EB; #06B6D4; #0D9488; #2563EB" dur="6s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#06B6D4">
+        <animate attributeName="stop-color" values="#06B6D4; #10B981; #2563EB; #06B6D4" dur="6s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+
+    <!-- Shimmering Border Gradient Light -->
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.4">
+        <animate attributeName="stop-color" values="#2563EB; #06B6D4; #10B981; #2563EB" dur="6s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="50%" stop-color="#06B6D4" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.4">
+        <animate attributeName="stop-color" values="#10B981; #2563EB; #06B6D4; #10B981" dur="6s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+
+    <!-- Cyber Scanline Gradient Light -->
+    <linearGradient id="scanlineGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0" />
+      <stop offset="50%" stop-color="#2563EB" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Soft Light Grid Pattern -->
+    <pattern id="gridPattern" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="rgba(15, 23, 42, 0.03)" stroke-width="1" />
+    </pattern>
+
+    <!-- Clip Paths for Typewriter Phrases -->
+    <clipPath id="typeClip1">
+      <rect x="0" y="0" height="40" width="0">
+        <animate attributeName="width" values="0; 260; 260; 0; 0" keyTimes="0; 0.18; 0.43; 0.48; 1" dur="12s" repeatCount="indefinite" />
+      </rect>
+    </clipPath>
+    
+    <clipPath id="typeClip2">
+      <rect x="0" y="0" height="40" width="0">
+        <animate attributeName="width" values="0; 0; 270; 270; 0; 0" keyTimes="0; 0.50; 0.68; 0.93; 0.98; 1" dur="12s" repeatCount="indefinite" />
+      </rect>
+    </clipPath>
+
+    <!-- ASCII Mask for Sequential Line Reveal -->
+    <clipPath id="asciiRevealClip">
+      <rect x="30" y="70" width="420" height="0">
+        <animate attributeName="height" values="0; 480" dur="2.5s" fill="freeze" keyTimes="0; 1" calcMode="spline" keySplines="0.25 0.1 0.25 1" />
+      </rect>
+    </clipPath>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="1180" height="610" rx="24" class="bg-main" />
+  
+  <!-- Light Grid -->
+  <rect width="1180" height="610" rx="24" fill="url(#gridPattern)" />
+
+  <!-- Soft Ambient Radial Orbs (Light Mode) -->
+  <g filter="url(#orbBlur)">
+    <!-- Royal Blue Orb -->
+    <circle cx="220" cy="180" r="220" fill="#3B82F6" opacity="0.14">
+      <animate attributeName="cx" values="220; 300; 180; 220" dur="15s" repeatCount="indefinite" />
+      <animate attributeName="cy" values="180; 120; 240; 180" dur="18s" repeatCount="indefinite" />
+    </circle>
+    <!-- Cyan Orb -->
+    <circle cx="950" cy="420" r="240" fill="#06B6D4" opacity="0.12">
+      <animate attributeName="cx" values="950; 880; 980; 950" dur="16s" repeatCount="indefinite" />
+      <animate attributeName="cy" values="420; 490; 380; 420" dur="20s" repeatCount="indefinite" />
+    </circle>
+    <!-- Emerald Orb -->
+    <circle cx="600" cy="100" r="180" fill="#10B981" opacity="0.10">
+      <animate attributeName="cx" values="600; 660; 540; 600" dur="14s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <!-- Ambient Floating Particles (Light Mode) -->
+  <g fill="#2563EB" opacity="0.35">
+    <circle cx="120" cy="140" r="1.5">
+      <animate attributeName="cy" values="140; 120; 140" dur="4s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.2; 0.7; 0.2" dur="4s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="400" cy="480" r="2">
+      <animate attributeName="cy" values="480; 450; 480" dur="6s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.2; 0.8; 0.2" dur="6s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="750" cy="120" r="1.5">
+      <animate attributeName="cy" values="120; 90; 120" dur="5s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.1; 0.6; 0.1" dur="5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1080" cy="310" r="2">
+      <animate attributeName="cy" values="310; 280; 310" dur="7s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.3; 0.8; 0.3" dur="7s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <!-- Outer Glass Border -->
+  <rect x="2" y="2" width="1176" height="606" rx="23" fill="none" stroke="url(#borderGrad)" stroke-width="1.5" />
+
+  <!-- ======================================================== -->
+  <!-- LEFT PANEL: ASCII CYBER TERMINAL (Occupies ~38%, 420px)    -->
+  <!-- ======================================================== -->
+  <g class="glass-shadow" transform="translate(30, 30)">
+    <!-- Glass Card Container -->
+    <rect width="420" height="550" rx="16" class="panel-bg" />
+    <rect width="420" height="550" rx="16" fill="none" stroke="rgba(15, 23, 42, 0.08)" stroke-width="1" />
+    
+    <!-- Header Bar -->
+    <path d="M 0 16 C 0 7.16 7.16 0 16 0 L 404 0 C 412.84 0 420 7.16 420 16 L 420 42 L 0 42 Z" fill="rgba(15, 23, 42, 0.03)" />
+    <line x1="0" y1="42" x2="420" y2="42" stroke="rgba(15, 23, 42, 0.08)" stroke-width="1" />
+    
+    <!-- Window Control Buttons -->
+    <circle cx="22" cy="21" r="5.5" fill="#FF5F56" />
+    <circle cx="38" cy="21" r="5.5" fill="#FFBD2E" />
+    <circle cx="54" cy="21" r="5.5" fill="#27C93F" />
+
+    <!-- Terminal Window Title -->
+    <text x="210" y="26" text-anchor="middle" class="font-mono text-muted" font-size="11" letter-spacing="1">avatar.asc — 80x24</text>
+    
+    <!-- Live Status Indicator -->
+    <g transform="translate(355, 14)">
+      <rect width="45" height="15" rx="7.5" fill="rgba(37, 99, 235, 0.1)" stroke="rgba(37, 99, 235, 0.3)" stroke-width="0.8" />
+      <circle cx="10" cy="7.5" r="3" fill="#2563EB">
+        <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite" />
+      </circle>
+      <text x="18" y="11" class="font-mono" fill="#2563EB" font-size="8" font-weight="700">LIVE</text>
+    </g>
+
+    <!-- ASCII Art Group with Floating Motion & Line Reveal -->
+    <g clip-path="url(#asciiRevealClip)">
+      <g fill="url(#asciiGrad)" class="font-mono" font-size="10.5" font-weight="600" letter-spacing="1.2">
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-6; 0,0" dur="6s" repeatCount="indefinite" />
+        
+        <!-- Detailed ASCII Portrait Lines -->
+        <text x="210" y="80" text-anchor="middle">        .---.       </text>
+        <text x="210" y="96" text-anchor="middle">      ./     \.     </text>
+        <text x="210" y="112" text-anchor="middle">     /    _    \    </text>
+        <text x="210" y="128" text-anchor="middle">    |   /   \   |   </text>
+        <text x="210" y="144" text-anchor="middle">   .-------------.. </text>
+        <text x="210" y="160" text-anchor="middle">  /  .-.     .-.  \ </text>
+        <text x="210" y="176" text-anchor="middle"> |  | # |   | # |  |</text>
+        <text x="210" y="192" text-anchor="middle"> |   '-'     '-'   |</text>
+        <text x="210" y="208" text-anchor="middle"> |       ___       |</text>
+        <text x="210" y="224" text-anchor="middle">  \     /   \     /</text>
+        <text x="210" y="240" text-anchor="middle">   '---'=====---'  </text>
+        <text x="210" y="256" text-anchor="middle">      /  . .  \     </text>
+        <text x="210" y="272" text-anchor="middle">     /  /   \  \    </text>
+        <text x="210" y="288" text-anchor="middle">    /  ./   \.  \   </text>
+        <text x="210" y="304" text-anchor="middle">   :---'-----'---:  </text>
+        <text x="210" y="320" text-anchor="middle">   | [SHUBHAM_AI] | </text>
+        <text x="210" y="336" text-anchor="middle">   '-------------'  </text>
+        <text x="210" y="352" text-anchor="middle">   /  /\/\/\/\  \   </text>
+        <text x="210" y="368" text-anchor="middle">  /  /  /\/\  \  \  </text>
+        <text x="210" y="384" text-anchor="middle"> /  /  /    \  \  \ </text>
+        <text x="210" y="400" text-anchor="middle"> '----------------' </text>
+
+        <!-- Blinking ASCII Cursor -->
+        <rect x="290" y="390" width="8" height="12" fill="#2563EB">
+          <animate attributeName="opacity" values="1;0;1" dur="0.8s" repeatCount="indefinite" />
+        </rect>
+      </g>
+    </g>
+
+    <!-- Animated Cyber Scanline Overlay -->
+    <rect x="1" y="43" width="418" height="12" fill="url(#scanlineGrad)">
+      <animate attributeName="y" values="43; 490; 43" dur="4s" repeatCount="indefinite" />
+    </rect>
+
+    <!-- Cyber Telemetry Footer -->
+    <g transform="translate(20, 495)">
+      <rect width="380" height="40" rx="8" fill="rgba(255, 255, 255, 0.9)" stroke="rgba(15, 23, 42, 0.08)" />
+      
+      <text x="15" y="18" class="font-mono text-muted" font-size="9.5" font-weight="500">SYS.LOC: <tspan fill="#2563EB">PUNE, IN 🇮🇳</tspan></text>
+      <text x="15" y="31" class="font-mono text-muted" font-size="9.5" font-weight="500">STATUS: <tspan fill="#10B981">BUILDING &amp; SCALING 🚀</tspan></text>
+
+      <text x="365" y="24" text-anchor="end" class="font-mono" fill="#2563EB" font-size="10" font-weight="700">v2.5</text>
+    </g>
+  </g>
+
+  <!-- ======================================================== -->
+  <!-- RIGHT PANEL: PROFESSIONAL TERMINAL (Occupies ~58%, 680px)  -->
+  <!-- ======================================================== -->
+  <g class="glass-shadow" transform="translate(470, 30)">
+    <!-- Glass Panel Background -->
+    <rect width="680" height="550" rx="16" class="panel-bg" />
+    <rect width="680" height="550" rx="16" fill="none" stroke="rgba(15, 23, 42, 0.08)" stroke-width="1" />
+
+    <!-- Window Header Bar -->
+    <path d="M 0 16 C 0 7.16 7.16 0 16 0 L 664 0 C 672.84 0 680 7.16 680 16 L 680 42 L 0 42 Z" fill="rgba(15, 23, 42, 0.03)" />
+    <line x1="0" y1="42" x2="680" y2="42" stroke="rgba(15, 23, 42, 0.08)" stroke-width="1" />
+
+    <!-- Control Buttons -->
+    <circle cx="22" cy="21" r="5.5" fill="#FF5F56" />
+    <circle cx="38" cy="21" r="5.5" fill="#FFBD2E" />
+    <circle cx="54" cy="21" r="5.5" fill="#27C93F" />
+
+    <!-- Terminal Tab Title -->
+    <text x="340" y="26" text-anchor="middle" class="font-mono text-muted" font-size="11" letter-spacing="0.5">shubham@profile ~ zsh (main)</text>
+
+    <!-- Branch Badge -->
+    <g transform="translate(585, 13)">
+      <rect width="75" height="18" rx="4" fill="rgba(37, 99, 235, 0.1)" stroke="rgba(37, 99, 235, 0.3)" stroke-width="0.8" />
+      <text x="37.5" y="12.5" text-anchor="middle" class="font-mono" fill="#2563EB" font-size="9" font-weight="600">git:main ✓</text>
+    </g>
+
+    <!-- SECTION 1: GREETING & DYNAMIC TYPING -->
+    <g transform="translate(35, 75)">
+      <!-- Prompt Line -->
+      <text x="0" y="0" class="font-mono text-muted" font-size="13">
+        <tspan fill="#10B981">shubham@dev</tspan>:<tspan fill="#06B6D4">~</tspan>$ cat profile.json
+      </text>
+
+      <!-- Hero Greeting -->
+      <text x="0" y="32" class="font-sans text-primary" font-size="18" font-weight="500">
+        Hi 👋, I'm
+      </text>
+
+      <!-- Hero Name -->
+      <text x="92" y="34" class="font-sans text-accent" font-size="28" font-weight="800" letter-spacing="-0.5">
+        Shubham Zende
+      </text>
+
+      <!-- Animated Typewriter Block -->
+      <g transform="translate(0, 62)">
+        <text x="0" y="0" class="font-mono text-accent" font-size="18" font-weight="700">&gt;</text>
+        
+        <!-- Phrase 1: Full Stack Developer -->
+        <g clip-path="url(#typeClip1)" transform="translate(20, -14)">
+          <text x="0" y="14" class="font-mono text-primary" font-size="16" font-weight="600" letter-spacing="0.5">Full Stack Developer</text>
+        </g>
+
+        <!-- Phrase 2: AI & Systems Engineer -->
+        <g clip-path="url(#typeClip2)" transform="translate(20, -14)">
+          <text x="0" y="14" class="font-mono text-primary" font-size="16" font-weight="600" letter-spacing="0.5">AI &amp; Systems Engineer</text>
+        </g>
+
+        <!-- Blinking Typewriter Cursor -->
+        <rect x="245" y="-14" width="8" height="18" fill="#2563EB">
+          <animate attributeName="opacity" values="1;0;1" dur="0.8s" repeatCount="indefinite" />
+        </rect>
+      </g>
+    </g>
+
+    <!-- SECTION 2: METADATA SEQUENTIAL REVEAL (Sequential Key-Values) -->
+    <g transform="translate(35, 175)">
+      <!-- Row 1: Location -->
+      <g transform="translate(0, 0)">
+        <animate attributeName="opacity" values="0; 1" dur="0.5s" begin="0.3s" fill="freeze" />
+        <rect width="610" height="34" rx="8" class="card-row" />
+        <text x="14" y="21" class="font-sans text-muted" font-size="12" font-weight="500">
+          📍 <tspan fill="#0F172A" font-weight="600">Location:</tspan> Pune, Maharashtra, India 🇮🇳
+        </text>
+      </g>
+
+      <!-- Row 2: Education -->
+      <g transform="translate(0, 42)">
+        <animate attributeName="opacity" values="0; 1" dur="0.5s" begin="0.5s" fill="freeze" />
+        <rect width="610" height="34" rx="8" class="card-row" />
+        <text x="14" y="21" class="font-sans text-muted" font-size="12" font-weight="500">
+          🎓 <tspan fill="#0F172A" font-weight="600">Education:</tspan> B.Tech in Computer Science &amp; Engineering
+        </text>
+      </g>
+
+      <!-- Row 3: Current Focus -->
+      <g transform="translate(0, 84)">
+        <animate attributeName="opacity" values="0; 1" dur="0.5s" begin="0.7s" fill="freeze" />
+        <rect width="610" height="34" rx="8" class="card-row" />
+        <text x="14" y="21" class="font-sans text-muted" font-size="12" font-weight="500">
+          ⚡ <tspan fill="#0F172A" font-weight="600">Current Focus:</tspan> Building AI-Powered Platforms &amp; High-Perf SaaS
+        </text>
+      </g>
+
+      <!-- Row 4: Portfolio & Email -->
+      <g transform="translate(0, 126)">
+        <animate attributeName="opacity" values="0; 1" dur="0.5s" begin="0.9s" fill="freeze" />
+        <rect width="300" height="34" rx="8" class="card-row" />
+        <text x="14" y="21" class="font-sans text-muted" font-size="12" font-weight="500">
+          🌐 <tspan fill="#0F172A" font-weight="600">Portfolio:</tspan> <tspan fill="#2563EB">shubhamzende.in</tspan>
+        </text>
+
+        <rect x="310" y="0" width="300" height="34" rx="8" class="card-row" />
+        <text x="324" y="21" class="font-sans text-muted" font-size="12" font-weight="500">
+          📫 <tspan fill="#0F172A" font-weight="600">Email:</tspan> <tspan fill="#2563EB">shubhamzende144@gmail.com</tspan>
+        </text>
+      </g>
+    </g>
+
+    <!-- SECTION 3: SKILLS SECTION (Glowing Pills with Micro-Animations) -->
+    <g transform="translate(35, 365)">
+      <text x="0" y="0" class="font-mono text-muted" font-size="11" font-weight="700" letter-spacing="1">⚡ TECH STACK &amp; TOOLING</text>
+      
+      <!-- Pill Grid Row 1 -->
+      <g transform="translate(0, 12)">
+        <!-- React -->
+        <g transform="translate(0, 0)">
+          <rect width="82" height="28" rx="8" class="pill-bg" />
+          <text x="41" y="18" text-anchor="middle" class="font-sans text-primary" font-size="11" font-weight="600">React</text>
+          <animateTransform attributeName="transform" type="scale" values="1;1.04;1" dur="4s" repeatCount="indefinite" additive="sum" />
+        </g>
+        <!-- Next.js -->
+        <g transform="translate(90, 0)">
+          <rect width="90" height="28" rx="8" class="pill-bg" />
+          <text x="45" y="18" text-anchor="middle" class="font-sans text-primary" font-size="11" font-weight="600">Next.js</text>
+          <animateTransform attributeName="transform" type="scale" values="1;1.04;1" dur="4s" begin="0.3s" repeatCount="indefinite" additive="sum" />
+        </g>
+        <!-- TypeScript -->
+        <g transform="translate(188, 0)">
+          <rect width="105" height="28" rx="8" class="pill-bg" />
+          <text x="52.5" y="18" text-anchor="middle" class="font-sans text-primary" font-size="11" font-weight="600">TypeScript</text>
+          <animateTransform attributeName="transform" type="scale" values="1;1.04;1" dur="4s" begin="0.6s" repeatCount="indefinite" additive="sum" />
+        </g>
+        <!-- Node.js -->
+        <g transform="translate(301, 0)">
+          <rect width="92" height="28" rx="8" class="pill-bg" />
+          <text x="46" y="18" text-anchor="middle" class="font-sans text-primary" font-size="11" font-weight="600">Node.js</text>
+          <animateTransform attributeName="transform" type="scale" values="1;1.04;1" dur="4s" begin="0.9s" repeatCount="indefinite" additive="sum" />
+        </g>
+        <!-- Tailwind -->
+        <g transform="translate(401, 0)">
+          <rect width="94" height="28" rx="8" class="pill-bg" />
+          <text x="47" y="18" text-anchor="middle" class="font-sans text-primary" font-size="11" font-weight="600">Tailwind</text>
+          <animateTransform attributeName="transform" type="scale" values="1;1.04;1" dur="4s" begin="1.2s" repeatCount="indefinite" additive="sum" />
+        </g>
+        <!-- Python -->
+        <g transform="translate(503, 0)">
+          <rect width="85" height="28" rx="8" class="pill-bg" />
+          <text x="42.5" y="18" text-anchor="middle" class="font-sans text-primary" font-size="11" font-weight="600">Python</text>
+          <animateTransform attributeName="transform" type="scale" values="1;1.04;1" dur="4s" begin="1.5s" repeatCount="indefinite" additive="sum" />
+        </g>
+      </g>
+
+      <!-- Pill Grid Row 2 -->
+      <g transform="translate(0, 48)">
+        <!-- Docker -->
+        <g transform="translate(0, 0)">
+          <rect width="86" height="28" rx="8" class="pill-bg" />
+          <text x="43" y="18" text-anchor="middle" class="font-sans text-primary" font-size="11" font-weight="600">Docker</text>
+          <animateTransform attributeName="transform" type="scale" values="1;1.04;1" dur="4s" begin="0.2s" repeatCount="indefinite" additive="sum" />
+        </g>
+        <!-- PostgreSQL -->
+        <g transform="translate(94, 0)">
+          <rect width="102" height="28" rx="8" class="pill-bg" />
+          <text x="51" y="18" text-anchor="middle" class="font-sans text-primary" font-size="11" font-weight="600">PostgreSQL</text>
+          <animateTransform attributeName="transform" type="scale" values="1;1.04;1" dur="4s" begin="0.5s" repeatCount="indefinite" additive="sum" />
+        </g>
+        <!-- AWS -->
+        <g transform="translate(204, 0)">
+          <rect width="72" height="28" rx="8" class="pill-bg" />
+          <text x="36" y="18" text-anchor="middle" class="font-sans text-primary" font-size="11" font-weight="600">AWS</text>
+          <animateTransform attributeName="transform" type="scale" values="1;1.04;1" dur="4s" begin="0.8s" repeatCount="indefinite" additive="sum" />
+        </g>
+        <!-- Git -->
+        <g transform="translate(284, 0)">
+          <rect width="65" height="28" rx="8" class="pill-bg" />
+          <text x="32.5" y="18" text-anchor="middle" class="font-sans text-primary" font-size="11" font-weight="600">Git</text>
+          <animateTransform attributeName="transform" type="scale" values="1;1.04;1" dur="4s" begin="1.1s" repeatCount="indefinite" additive="sum" />
+        </g>
+        <!-- Figma -->
+        <g transform="translate(357, 0)">
+          <rect width="80" height="28" rx="8" class="pill-bg" />
+          <text x="40" y="18" text-anchor="middle" class="font-sans text-primary" font-size="11" font-weight="600">Figma</text>
+          <animateTransform attributeName="transform" type="scale" values="1;1.04;1" dur="4s" begin="1.4s" repeatCount="indefinite" additive="sum" />
+        </g>
+        <!-- AI / RAG -->
+        <g transform="translate(445, 0)">
+          <rect width="90" height="28" rx="8" class="pill-bg" stroke="rgba(37, 99, 235, 0.4)" />
+          <text x="45" y="18" text-anchor="middle" class="font-sans" fill="#2563EB" font-size="11" font-weight="600">AI / RAG</text>
+          <animateTransform attributeName="transform" type="scale" values="1;1.04;1" dur="4s" begin="1.7s" repeatCount="indefinite" additive="sum" />
+        </g>
+      </g>
+    </g>
+
+    <!-- SECTION 4: SOCIAL ICONS & LIVE FOOTER -->
+    <g transform="translate(35, 475)">
+      <!-- Divider Line -->
+      <line x1="0" y1="0" x2="610" y2="0" stroke="url(#accentGradient)" stroke-width="1" opacity="0.3" />
+
+      <!-- Minimal Social Icons -->
+      <g transform="translate(0, 15)">
+        <!-- GitHub Icon -->
+        <g transform="translate(0, 0)">
+          <circle cx="16" cy="16" r="16" fill="rgba(15, 23, 42, 0.04)" stroke="rgba(15, 23, 42, 0.12)" stroke-width="1" />
+          <path d="M16 7C11.03 7 7 11.03 7 16C7 19.97 9.58 23.34 13.14 24.53C13.59 24.61 13.75 24.33 13.75 24.1C13.75 23.89 13.74 23.33 13.74 22.58C11.24 23.12 10.71 21.37 10.71 21.37C10.3 20.33 9.71 20.05 9.71 20.05C8.89 19.5 9.77 19.51 9.77 19.51C10.68 19.57 11.16 20.44 11.16 20.44C11.96 21.82 13.27 21.42 13.79 21.19C13.87 20.61 14.1 20.21 14.36 19.99C12.36 19.76 10.26 18.99 10.26 15.54C10.26 14.56 10.61 13.75 11.19 13.12C11.1 12.89 10.79 11.97 11.28 10.73C11.28 10.73 12.03 10.49 13.74 11.65C14.45 11.45 15.22 11.35 16 11.35C16.78 11.35 17.55 11.45 18.27 11.65C19.97 10.49 20.72 10.73 20.72 10.73C21.21 11.97 20.9 12.89 20.81 13.12C21.39 13.75 21.74 14.56 21.74 15.54C21.74 18.99 19.63 19.76 17.63 19.98C17.95 20.26 18.24 20.81 18.24 21.65C18.24 22.85 18.23 23.82 18.23 24.1C18.23 24.33 18.39 24.62 18.85 24.53C22.42 23.34 25 19.97 25 16C25 11.03 20.97 7 16 7Z" fill="#0F172A" />
+          <animateTransform attributeName="transform" type="scale" values="1;1.08;1" dur="3s" repeatCount="indefinite" additive="sum" />
+        </g>
+
+        <!-- LinkedIn Icon -->
+        <g transform="translate(44, 0)">
+          <circle cx="16" cy="16" r="16" fill="rgba(15, 23, 42, 0.04)" stroke="rgba(15, 23, 42, 0.12)" stroke-width="1" />
+          <path d="M11 12H13.5V21H11V12ZM12.25 8.5C11.42 8.5 10.75 9.17 10.75 10C10.75 10.83 11.42 11.5 12.25 11.5C13.08 11.5 13.75 10.83 13.75 10C13.75 9.17 13.08 8.5 12.25 8.5ZM15 12H17.3V13.23H17.33C17.65 12.63 18.42 12 19.57 12C21.96 12 22.4 13.57 22.4 15.62V21H19.9V16.71C19.9 15.69 19.88 14.38 18.48 14.38 C17.06 14.38 16.84 15.49 16.84 16.64V21H14.34V12H15Z" fill="#2563EB" />
+          <animateTransform attributeName="transform" type="scale" values="1;1.08;1" dur="3s" begin="0.5s" repeatCount="indefinite" additive="sum" />
+        </g>
+
+        <!-- Twitter / X Icon -->
+        <g transform="translate(88, 0)">
+          <circle cx="16" cy="16" r="16" fill="rgba(15, 23, 42, 0.04)" stroke="rgba(15, 23, 42, 0.12)" stroke-width="1" />
+          <path d="M18.25 9.5H20.5L15.5 15.2L21.3 22.8H16.7L13.1 18.1L9 22.8H6.75L12.1 16.7L6.5 9.5H11.2L14.4 13.7L18.25 9.5ZM17.4 21.4H18.7L10.4 10.8H9L17.4 21.4Z" fill="#0F172A" />
+          <animateTransform attributeName="transform" type="scale" values="1;1.08;1" dur="3s" begin="1s" repeatCount="indefinite" additive="sum" />
+        </g>
+
+        <!-- Portfolio Icon -->
+        <g transform="translate(132, 0)">
+          <circle cx="16" cy="16" r="16" fill="rgba(15, 23, 42, 0.04)" stroke="rgba(15, 23, 42, 0.12)" stroke-width="1" />
+          <path d="M16 8C11.58 8 8 11.58 8 16C8 20.42 11.58 24 16 24C20.42 24 24 20.42 24 16C24 11.58 20.42 8 16 8ZM16 10C16.8 10 17.5 11.2 17.8 13H14.2C14.5 11.2 15.2 10 16 10ZM10.2 16C10.1 15.3 10 14.7 10 14H13.8C13.7 14.7 13.7 15.3 13.7 16H10.2ZM16 22C15.2 22 14.5 20.8 14.2 19H17.8C17.5 20.8 16.8 22 16 22ZM18.3 16C18.3 15.3 18.3 14.7 18.2 14H22C22 14.7 21.9 15.3 21.8 16H18.3Z" fill="#10B981" />
+          <animateTransform attributeName="transform" type="scale" values="1;1.08;1" dur="3s" begin="1.5s" repeatCount="indefinite" additive="sum" />
+        </g>
+      </g>
+
+      <!-- Live Status Footer (Right Aligned) -->
+      <g transform="translate(420, 24)">
+        <circle cx="0" cy="0" r="4" fill="#10B981">
+          <animate attributeName="r" values="4; 7; 4" dur="2s" repeatCount="indefinite" />
+          <animate attributeName="opacity" values="1; 0.4; 1" dur="2s" repeatCount="indefinite" />
+        </circle>
+        <text x="12" y="4" class="font-sans text-muted" font-size="11" font-weight="500">Available for projects &amp; collabs</text>
+      </g>
+    </g>
+  </g>
+</svg>
