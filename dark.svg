@@ -2,7 +2,8 @@
   <defs>
     <!-- Dark Mode Styles & Fonts -->
     <style>
-      @import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700;800&amp;display=swap');
+      <![CDATA[
+      @import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap');
       
       .bg-main { fill: #030712; }
       .text-primary { fill: #F8FAFC; font-family: 'Inter', system-ui, -apple-system, sans-serif; }
@@ -18,6 +19,7 @@
       /* Subtle Drop Shadow */
       .glow-shadow { filter: url(#glowFilter); }
       .glass-shadow { filter: url(#glassShadow); }
+      ]]>
     </style>
 
     <!-- Filters for Glow & Glass Shadow -->
